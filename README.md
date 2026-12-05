@@ -169,12 +169,12 @@ Example response from the API reference, abridged — real values depend on the 
 | `categories[]` | object[] |  |
 | `categories[].name` | string |  |
 | `description` | string |  |
-| `posts_count` | object |  |
+| `posts_count` | null |  |
 | `screenshots` | string[] |  |
-| `pricing_type` | object |  |
+| `pricing_type` | null |  |
 | `social_links` | object |  |
 | `social_links.website` | string |  |
-| `reviews_count` | object |  |
+| `reviews_count` | null |  |
 | `reviews_rating` | number |  |
 | `reviewers_count` | integer |  |
 
