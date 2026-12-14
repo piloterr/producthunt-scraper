@@ -10,7 +10,7 @@ The **Piloterr Product Hunt Scraper API** lets you extract public data from Prod
 
 - **ProductHunt Product Info API** — Retrieve product data from ProductHunt, including tagline, categories, screenshots, reviews rating, and social links.
 
-Use it for lead generation, CRM enrichment, market mapping, investment research or job market analytics.
+Use it for startup discovery, competitor watch, lead generation, investment sourcing or market research on new products and tools.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
@@ -194,11 +194,11 @@ Ready-to-run examples live in the [`examples/`](examples) folder. Each one reads
 
 ## Practical use cases
 
-- **Lead generation** — Build target account lists from public company data.
-- **CRM enrichment** — Keep firmographics, websites and descriptions up to date.
-- **Market mapping** — Map competitors and segments across countries and industries.
-- **Investment research** — Screen companies, funding and signals for deal flow.
-- **Job market analytics** — Track hiring, roles and salaries where available.
+- **Startup discovery** — Spot new products and tools as soon as they launch.
+- **Competitor watch** — Get alerted when products in your space launch or get featured.
+- **Lead generation** — Build lists of new products with their websites and links.
+- **Investment sourcing** — Screen early-stage products for deal flow.
+- **Market research** — Map categories, pricing and trends among new launches.
 
 ## Why Piloterr?
 
@@ -248,12 +248,12 @@ Use Piloterr from your own language with a typed client:
 
 ## Related scrapers
 
-- [Company Database Scraper API](https://github.com/piloterr/company-data-api)
-- [Crunchbase Scraper API](https://github.com/piloterr/crunchbase-scraper)
-- [Europages Scraper API](https://github.com/piloterr/europages-scraper)
-- [Fiverr Scraper API](https://github.com/piloterr/fiverr-scraper)
-- [G2 Scraper API](https://github.com/piloterr/g2-scraper)
-- [GitHub Scraper API](https://github.com/piloterr/github-scraper)
+- [BetaList Scraper API](https://github.com/piloterr/betalist-scraper)
+- [DevHunt Scraper API](https://github.com/piloterr/devhunt-scraper)
+- [Fazier Scraper API](https://github.com/piloterr/fazier-scraper)
+- [Indie Hackers Scraper API](https://github.com/piloterr/indiehackers-scraper)
+- [Launching Next Scraper API](https://github.com/piloterr/launchingnext-scraper)
+- [Microlaunch Scraper API](https://github.com/piloterr/microlaunch-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
