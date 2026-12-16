@@ -14,7 +14,7 @@ Use it for startup discovery, competitor watch, lead generation, investment sour
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [ProductHunt Product Info API](#producthunt-product-info-api) | `/v2/producthunt/product/info` | 1 | Retrieve product data from ProductHunt, including tagline, categories, screenshots, reviews rating, and social links. |
+| [ProductHunt Product Info API](#producthunt-product-info-api) | `/v2/producthunt/product/info` | 100 | Retrieve product data from ProductHunt, including tagline, categories, screenshots, reviews rating, and social links. |
 
 ## Table of contents
 
@@ -46,7 +46,7 @@ pip install requests        # Python
 
 Retrieve product data from ProductHunt, including tagline, categories, screenshots, reviews rating, and social links.
 
-`GET | POST https://api.piloterr.com/v2/producthunt/product/info` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/producthunt/product/info` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -220,7 +220,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/producthunt/product/info` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/producthunt/product/info` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Product Hunt API return?
 
